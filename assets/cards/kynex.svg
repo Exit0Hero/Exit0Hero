@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 266" role="img" aria-label="Kynex: Camera-based rehab platform: patient app, clinic dashboard and calibration lab on one database. I work on the movement camera: pose tracking, keeping the right person, counting only what was actually seen.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f14"/><stop offset="1" stop-color="#121821"/></linearGradient>
+<radialGradient id="gl" cx="1" cy="0" r=".8"><stop offset="0" stop-color="#ff9e3b" stop-opacity=".20"/><stop offset="1" stop-color="#ff9e3b" stop-opacity="0"/></radialGradient>
+<linearGradient id="ed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset=".55" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#ff9e3b" stop-opacity=".55"/></linearGradient>
+</defs>
+<rect width="600" height="266" rx="18" fill="url(#bg)"/>
+<rect width="600" height="266" rx="18" fill="url(#gl)"/>
+<rect x=".75" y=".75" width="598.5" height="264.5" rx="17.25" fill="none" stroke="url(#ed)" stroke-width="1.5"/>
+<circle cx="36" cy="40" r="4" fill="#ff9e3b"/>
+<text x="48" y="44.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.8" fill="#ff9e3b">BUILDING NOW</text>
+<text x="564" y="46" text-anchor="end" font-family="-apple-system, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="20" fill="#8b949e">↗</text>
+<text x="32" y="90" font-family="-apple-system, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="32" font-weight="750" letter-spacing="-.6" fill="#f0f3f6">Kynex</text>
+<text x="32" y="122" font-family="-apple-system, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="15.5" fill="#9da7b3">Camera-based rehab platform: patient app, clinic</text>
+<text x="32" y="144" font-family="-apple-system, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="15.5" fill="#9da7b3">dashboard and calibration lab on one database.</text>
+<text x="32" y="166" font-family="-apple-system, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="15.5" fill="#9da7b3">I work on the movement camera: pose tracking, keeping</text>
+<text x="32" y="188" font-family="-apple-system, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="15.5" fill="#9da7b3">the right person, counting only what was actually seen.</text>
+<rect x="32" y="218" width="94" height="24" rx="12" fill="#ff9e3b" fill-opacity=".10" stroke="#ff9e3b" stroke-opacity=".35"/><text x="43" y="234.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace" font-size="12" fill="#e6edf3">TypeScript</text>
+<rect x="134" y="218" width="86" height="24" rx="12" fill="#ff9e3b" fill-opacity=".10" stroke="#ff9e3b" stroke-opacity=".35"/><text x="145" y="234.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace" font-size="12" fill="#e6edf3">MediaPipe</text>
+<rect x="228" y="218" width="58" height="24" rx="12" fill="#ff9e3b" fill-opacity=".10" stroke="#ff9e3b" stroke-opacity=".35"/><text x="239" y="234.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace" font-size="12" fill="#e6edf3">React</text>
+<text x="568" y="234.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-style="italic" fill="#8b949e">in development</text>
+</svg>
