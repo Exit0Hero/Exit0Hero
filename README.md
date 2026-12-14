@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Exit0Hero. I build software that measures the real world, and says plainly what it can't."/>
+  <img src="assets/hero-v2.svg" width="100%" alt="Exit0Hero. I build software that measures the real world, and says plainly what it can't."/>
 </p>
 
 <p align="center"><sub><code>4 : 04</code></sub><br/>
