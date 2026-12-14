@@ -1,119 +1,70 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Exit0Hero: I build software that measures the real world, and says plainly what it can't."/>
+</p>
 
-<img src="assets/hero-header.svg" alt="Karan Sasane — AI Systems Engineer" width="100%"/>
+Most of what I build points a sensor (usually a phone camera) at people, or simulates something messy, and tries to turn it into numbers someone can trust. The hard part is rarely the model. It's knowing **when the output is wrong**, and making the software admit it.
 
-</div>
+## Building now
 
----
+| | |
+|---|---|
+| **[Kynex](https://github.com/Exit0Hero/kynex)** · TypeScript | Camera-based rehab platform: a patient app, a clinic dashboard and a calibration lab on one database. I work on the movement camera: pose tracking, keeping hold of the right person, and repetitions that are only counted when they were actually seen. *In development.* |
+| **[EdgeVitals](https://github.com/Exit0Hero/EdgeVitals)** · TypeScript | A daily wellness check-in built on on-device camera signal processing: two short scans a day, a personal 14-day baseline, and trends that only show what the signal can support. *Wellness software, not a medical device.* |
 
-<div align="center">
+## Research and simulation
 
-<img src="assets/positioning-banner.svg" alt="I don't just use AI — I engineer systems around it." width="100%"/>
+| | |
+|---|---|
+| **[SWARM](https://github.com/Exit0Hero/SWARM)** · Python | Simulated drones and ground robots searching a disaster area: sharing uncertain information, dividing work, learning to cooperate. A research simulator, not a controller for real hardware. |
+| **[FlyMind](https://github.com/Exit0Hero/FlyMind)** · Python | Predicts directed neuron connectivity in the fruit-fly connectome from biological and morphological features, validated on neurons the model never saw. |
+| **[007](https://github.com/Exit0Hero/007)** · Python | A local, autonomous research agent: it plans, searches, fetches evidence and writes reports where every claim carries a traceable citation. |
+| **[blackhole-simulation](https://github.com/Exit0Hero/blackhole-simulation)** · HTML | An astrophysics demo of a black hole, in the browser. |
 
-</div>
+## Apps and tools
 
----
+| | |
+|---|---|
+| **[SecureDispose](https://github.com/Exit0Hero/SecureDispose)** · PowerShell | Windows desktop utility for controlled corruption testing. It only ever touches disposable copies, never the originals. |
+| **[ROBIN](https://github.com/Exit0Hero/ROBIN)** · JavaScript | A full-stack AI assistant (React + Vite, Node + Express); the AI provider is only ever called from the server. |
+| **[Unaccounted](https://github.com/Exit0Hero/unaccounted)** · TypeScript | Business intelligence that turns accounting data into insights. |
+| **[AdaptIQ](https://github.com/Exit0Hero/Adaptive-learning-system)** · TypeScript | Adaptive learning that finds *why* a student is stuck by walking a knowledge graph of concept dependencies. |
+| **[Interview Simulator](https://github.com/Exit0Hero/Interview-Simulator)** · Python | Timed, customisable mock interviews with a performance summary at the end. |
+| **[Netflix Stats Explorer](https://github.com/Exit0Hero/Netflix-Stats-Explorer)** · Python | Interactive dashboard of the Netflix catalogue by genre, year and rating (pandas, Plotly, Streamlit). |
 
-## What I Build
+<details>
+<summary>More: games and smaller builds</summary>
 
-<div align="center">
+- **[Battle for the Quest o' Tsundere](https://github.com/Exit0Hero/Battle-for-the-Quest-o-Tsundere)**: a fast 2D arcade shooter in Pygame, ending in a boss fight.
+- **[StreamSphere](https://github.com/Exit0Hero/streamsphere)**: a streaming web app on Next.js and Supabase, playing Internet Archive content.
+- **[CineScope](https://github.com/Exit0Hero/Connectors)**: movie discovery in plain HTML, CSS and JavaScript on TMDb data.
+- **[skill_gap_radar](https://github.com/Exit0Hero/skill_gap_radar)** and **[python-ci-demo](https://github.com/Exit0Hero/python-ci-demo)**.
 
-<img src="assets/projects/schedule-ai.svg" alt="Schedule AI — Intelligent timetable scheduling" width="100%"/>
+</details>
 
-<br/>
+## How I work
 
-<img src="assets/projects/adapt-iq.svg" alt="AdaptIQ — Adaptive learning system" width="100%"/>
+- **Write the pass/fail criteria before the code.** Then don't move them when the result is inconvenient.
+- **Keep evidence and claims apart.** A model agreeing with another model isn't ground truth; a synthetic test isn't a field test.
+- **Ship the limitations section.** If a measurement can't be trusted in some condition, the software should say so rather than guess.
 
-<br/>
+## Toolbox
 
-<img src="assets/projects/interview-simulator.svg" alt="Interview Simulator — AI-powered mock interviews" width="100%"/>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-<br/>
+## Activity
 
-<img src="assets/projects/netflix-rec.svg" alt="Netflix Stats Explorer — Data visualization" width="100%"/>
-
-<br/>
-
-<img src="assets/projects/minibiz-erp.svg" alt="MiniBiz ERP — AI-powered business intelligence" width="100%"/>
-
-</div>
-
----
-
-## Technology Matrix
-
-<div align="center">
-
-<img src="assets/tech-matrix.svg" alt="Technology stack matrix" width="100%"/>
-
-</div>
-
----
-
-## Current Telemetry
-
-<div align="center">
-
-<img src="assets/terminal-log.svg" alt="Current telemetry and what I am building" width="100%"/>
-
-</div>
-
----
-
-## GitHub Telemetry
-
-<div align="center">
-
-<img src="assets/stats-card.svg" alt="GitHub statistics overview" width="495"/>
-
-</div>
-
-<div align="center">
-
-<!-- Dynamic GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=Exit0Hero&show_icons=true&theme=dark&bg_color=0D0F12&hide_border=true&title_color=FF9E3B&icon_color=FF6B35&text_color=F3F4F6&ring_color=FF9E3B" alt="GitHub Stats" width="400"/>
-
-&nbsp;&nbsp;
-
-<!-- Top Languages -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Exit0Hero&layout=compact&theme=dark&bg_color=0D0F12&hide_border=true&title_color=FF9E3B&text_color=F3F4F6&langs_count=6" alt="Top Languages" width="260"/>
-
-</div>
-
-<div align="center">
-
-<!-- Streak Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Exit0Hero&theme=dark&background=0D0F12&hide_border=true&ring=FF9E3B&fire=FF6B35&currStreakLabel=FF9E3B&sideLabels=F3F4F6" alt="GitHub Streak" width="400"/>
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<!-- Snake Animation — auto-generated by GitHub Actions -->
-<img src="assets/animations/github-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
-
-</div>
-
----
-
-## System Loop
-
-<div align="center">
-
-<img src="assets/status-loop.svg" alt="Build, Learn, Experiment, Repeat — the system loop continues" width="500"/>
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-<img src="assets/social-footer.svg" alt="Connect via GitHub, LinkedIn, Email" width="500"/>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Exit0Hero/Exit0Hero/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/Exit0Hero/Exit0Hero/output/snake-light.svg" alt="Contribution graph being eaten by a snake" width="100%"/>
+</picture>

@@ -1,60 +1,30 @@
-name: Generate Snake Animation
+name: Contribution snake
 
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
+
+permissions:
+  contents: write
 
 jobs:
-  generate-snake:
+  generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    permissions:
-      contents: write
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Checkout contribution snake (Platane/snk)
-        uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@v3
         with:
-          repository: Platane/snk
-          ref: v3
-          path: snk
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ff9e3b
+            dist/snake-light.svg?palette=github-light&color_snake=#d9730d
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
         with:
-          node-version: 20
-
-      - name: Install dependencies
-        run: cd snk && npm ci
-
-      - name: Generate snake animation (dark)
-        run: |
-          cd snk
-          npx snk \
-            --user Exit0Hero \
-            --color-scheme dark \
-            --svg-out ../assets/animations/github-snake-dark.svg
-
-      - name: Generate snake animation (light)
-        run: |
-          cd snk
-          npx snk \
-            --user Exit0Hero \
-            --color-scheme light \
-            --svg-out ../assets/animations/github-snake-light.svg
-
-      - name: Commit and push
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          mkdir -p assets/animations
-          git add assets/animations/github-snake-dark.svg assets/animations/github-snake-light.svg
-          git diff --cached --quiet || git commit -m "chore: update contribution snake animation"
-          git push
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: update contribution snake"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
