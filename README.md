@@ -2,6 +2,12 @@
   <img src="assets/hero.svg" width="100%" alt="Exit0Hero: I build software that measures the real world, and says plainly what it can't."/>
 </p>
 
+<p align="center"><sub><code>4 : 04</code></sub><br/>
+<em>He built machines to understand the world,<br/>
+Yet found himself more difficult to debug.<br/>
+The code evolved, as did the questions within him.</em><br/>
+<sub><code>still creates</code></sub></p>
+
 Most of what I build points a sensor (usually a phone camera) at people, or simulates something messy, and tries to turn it into numbers someone can trust. The hard part is rarely the model. It's knowing **when the output is wrong**, and making the software admit it.
 
 ## Building now
